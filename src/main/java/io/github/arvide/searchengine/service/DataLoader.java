@@ -12,7 +12,7 @@ import java.util.Map;
 
 import org.springframework.stereotype.Service;
 
-import io.github.arvide.searchengine.dto.Page;
+import io.github.arvide.searchengine.entity.Page;
 
 @Service
 public class DataLoader {
