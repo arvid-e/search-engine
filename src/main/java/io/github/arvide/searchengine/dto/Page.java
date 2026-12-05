@@ -1,4 +1,4 @@
-package io.github.arvide.searchengine.service.dto;
+package io.github.arvide.searchengine.dto;
 
 import java.util.List;
 
